@@ -7,6 +7,7 @@ Open Gitpod https://gitpod.io/new
 Paste URL yg sudah di fork
 
 Run di terminal Gitpod
+
 curl -L https://foundry.paradigm.xyz/ | bash
 source /home/gitpod/.bashrc
 foundryup
